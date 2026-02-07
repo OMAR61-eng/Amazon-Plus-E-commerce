@@ -1,8 +1,3 @@
--- Database Creation
-DROP DATABASE IF EXISTS ecommerce_project;
-CREATE DATABASE ecommerce_project;
-USE ecommerce_project;
-
 -- Users Table
 CREATE TABLE users (
     id INT AUTO_INCREMENT PRIMARY KEY,
